@@ -1,8 +1,5 @@
 # 🌐 Minirrede Social — Grafos com BFS
 
-> Trabalho prático da disciplina de **Estruturas de Dados Não Lineares** — aplicação de Teoria dos Grafos para modelar uma rede social simples com algoritmo de busca em largura (BFS).
-
----
 
 ## 📌 Sobre o Projeto
 
